@@ -16,6 +16,18 @@ The analysis covers sales performance, customer purchasing behavior, product pro
 
 ## Dashboard Pages
 
+### Overview
+![Overview](Screenshots/Overview.png)
+
+### Sales Analysis
+![Sales](Screenshots/Sales.png)
+
+### Customer Analysis
+![Customers](Screenshots/Customers.png)
+
+### Geography & Operations
+![Geography & Operations](Screenshots/Geography-Operations.png)
+
 ### 1. Overview
 Provides a general view of the store's performance through key performance indicators and sales trends.
 
